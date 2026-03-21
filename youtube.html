@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>YouTube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>▶️ YouTube Learning</h1>
+</header>
+
+<div class="container">
+
+  <div class="quiz-card" onclick="showContent('y1')">
+    <img src="https://images.unsplash.com/photo-1581091215367-59ab6b0c3c5b">
+    <h3>Programming Videos</h3>
+  </div>
+
+  <div id="y1" class="card" style="display:none;">
+    <p>Watch coding tutorials.</p>
+  </div>
+
+  <a href="index.html" class="back">⬅ Back</a>
+
+</div>
+
+<script>
+function showContent(id) {
+  document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>

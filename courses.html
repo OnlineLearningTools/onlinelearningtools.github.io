@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Courses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📚 Courses</h1>
+</header>
+
+<div class="container">
+
+  <div class="quiz-card" onclick="showContent('c1')">
+    <h3>Web Development</h3>
+    <p>Click to view</p>
+  </div>
+
+  <div class="quiz-card" onclick="showContent('c2')">
+    <h3>Digital Marketing</h3>
+    <p>Click to view</p>
+  </div>
+
+  <div class="quiz-card" onclick="showContent('c3')">
+    <h3>Programming</h3>
+    <p>Click to view</p>
+  </div>
+
+  <!-- Hidden Content -->
+  <div id="c1" class="card" style="display:none;">
+    <h3>Web Development</h3>
+    <p>HTML, CSS, JavaScript course details.</p>
+  </div>
+
+  <div id="c2" class="card" style="display:none;">
+    <h3>Digital Marketing</h3>
+    <p>SEO, Social Media, Ads learning.</p>
+  </div>
+
+  <div id="c3" class="card" style="display:none;">
+    <h3>Programming</h3>
+    <p>Python, Java, C++ basics.</p>
+  </div>
+
+  <a href="index.html" class="back">⬅ Back</a>
+
+</div>
+
+<script>
+function showContent(id) {
+  document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>

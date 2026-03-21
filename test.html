@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test Series</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📝 Test Series</h1>
+</header>
+
+<div class="container">
+
+  <div class="quiz-card" onclick="showContent('t1')">
+    <h3>Mock Tests</h3>
+  </div>
+
+  <div class="quiz-card" onclick="showContent('t2')">
+    <h3>Topic Tests</h3>
+  </div>
+
+  <div id="t1" class="card" style="display:none;">
+    <p>Practice full mock exams.</p>
+  </div>
+
+  <div id="t2" class="card" style="display:none;">
+    <p>Chapter-wise tests.</p>
+  </div>
+
+  <a href="index.html" class="back">⬅ Back</a>
+
+</div>
+
+<script>
+function showContent(id) {
+  document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>

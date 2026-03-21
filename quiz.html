@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎮 Quiz App</h1>
+</header>
+
+<div class="container">
+
+  <!-- Category Cards -->
+  <div class="quiz-card" onclick="openQuiz()">
+    <h3>1. HTML Quiz</h3>
+    <p>10 Questions • 30 sec</p>
+  </div>
+
+  <div class="quiz-card" onclick="openQuiz()">
+    <h3>2. CSS Quiz</h3>
+    <p>10 Questions • 30 sec</p>
+  </div>
+
+  <div class="quiz-card" onclick="openQuiz()">
+    <h3>3. JavaScript Quiz</h3>
+    <p>10 Questions • 30 sec</p>
+  </div>
+
+  <!-- Quiz Section (Hidden) -->
+  <div id="quizBox" style="display:none; margin-top:20px;">
+
+    <div class="card">
+      <h3>What is HTML?</h3>
+      <button onclick="checkAnswer(this,true)">Markup Language</button><br><br>
+      <button onclick="checkAnswer(this,false)">Programming Language</button>
+    </div>
+
+    <h2 id="score">Score: 0</h2>
+
+  </div>
+
+  <a href="index.html" class="back">⬅ Back</a>
+
+</div>
+
+<script>
+let score = 0;
+
+function openQuiz() {
+  document.getElementById("quizBox").style.display = "block";
+}
+
+function checkAnswer(btn, correct) {
+  if (correct) {
+    score++;
+    btn.style.background = "green";
+  } else {
+    btn.style.background = "red";
+  }
+
+  document.getElementById("score").innerText = "Score: " + score;
+}
+</script>
+
+</body>
+</html>
